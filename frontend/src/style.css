@@ -1,0 +1,27 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-ragnar-primary: #8B5CF6;
+  --color-ragnar-accent: #22D3EE;
+  --color-ragnar-panel: #1E293B;
+  --color-ragnar-background: #0B1020;
+  --color-ragnar-card: #151D32;
+  --color-ragnar-text: #F1F5F9;
+  --color-ragnar-muted: #94A3B8;
+  --color-ragnar-border: #293548;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-ragnar-background text-ragnar-text antialiased;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-ragnar-accent);
+    outline-offset: 3px;
+  }
+}
